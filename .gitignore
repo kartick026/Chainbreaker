@@ -1,17 +1,32 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-venv/
-.env
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
 
-# OS
-Thumbs.db
-.DS_Store
+# Build
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.pyc
+*.py[cod]
+__pycache__/
+venv/
+*.egg-info/
+.env
 
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Cache
 /tmp/
@@ -19,3 +34,7 @@ Thumbs.db
 
 # Agents
 .agents/
+
+# Logs
+*.log
+npm-debug.log*
